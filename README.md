@@ -18,8 +18,8 @@ This project is a **deep learning-based** application that detects a person's **
 ## 🛠 Installation & Usage  
 1. **Clone the repository**  
    ```bash
-   git clone https://github.com/aslin72/AGE_GENDER_DETECTION.git
-   cd AGE_GENDER_DETECTION
+   git clone https://github.com/ashvinpatidar13/Age-and-Gender-detection.git
+   cd Age-and-Gender-detection
    ```  
 2. **Install dependencies**  
    ```bash
